@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a399724-lean
 
 Standalone zero-import Lean `4.37.1` proof of the exact mod-12 reduction, binary twin-prime Goldbach equivalence on `n % 12 = 4`, and unconditional proof that finiteness of [OEIS A399724](https://oeis.org/A399724) ([google-deepmind/formal-conjectures#12851](https://github.com/google-deepmind/formal-conjectures/pull/12851)) implies the Twin Prime Conjecture.
